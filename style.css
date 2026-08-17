@@ -1,0 +1,19 @@
+nav a{
+
+    border: 4px solid blueviolet;
+
+
+}
+
+.caixa div{
+    display: inline-block;
+    border: 4px solid blueviolet;
+}
+
+span{
+    border: 4px solid blueviolet;
+}
+
+footer{
+    border: 4px solid blueviolet;
+}
